@@ -9,6 +9,17 @@ tags:
   - seti
   - missing-time
 ---
+> [!note]
+> Welcome to the D-SETI Research Archive, where I publish all my writing and research freely available through a human and machine readable format as an open data resource.  
+> 
+>  I produce essays, books, and videos using Integral Studies and creative dreamwork methods based on this research. My research focuses on several subjects:
+> 1. Literature review of hypnosis, dream, and ET/NHI topics related to 1980/90s alien abduction narratives and their relation to contemporary UAP Disclosure and Experiencer narratives
+> 2. Case studies derived from my hypnosis and dreamwork with experiencers
+> 3. Case studies about anomalous geometry from body marks associated with ET/NHI encounters or dreams and from UAP/UFO sightings, exploring the hypothesis that they may be SETI-style communication
+>    
+>    If you have a case or report you'd like to contribute to my research, please get in contact with me at daniel@dseti.org.
+>    
+>    If you are considering a dreamwork or hypnosis session with me, learn more at https://dseti.org/sessions  
 
 ![[Art/The Dream Search for ExtraTerrestrial Intelligence.png]]
 D-SETI Dreamwork is a **professional dreamwork and hypnosis service** offering and content production brand for the [shamanic dreaming hypothesis](Shamanic%20Dreamwork%20as%20a%20Precedent%20for%20Alien%20Abduction%20Experience%20(AAE)%20Hypnosis.md) of ET/UFO missing timeby Daniel Rekshan, a life-long experiencer of anomalous dreams, sufferer of [[Alien Abduction Believer Syndrome]], and an integral researcher. 

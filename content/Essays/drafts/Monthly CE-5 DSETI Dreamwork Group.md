@@ -1,0 +1,4 @@
+Join us for a monthly D-SETI Dreamwork group to share and discuss dreams related to CE-5 activities.  CE-5 stands for *close encounters of the fifth kind* and signify human initiated contact experience, which has been popularized most notably by Steven Greer, the Rahma Mission, and recent Psionic UAP Disclosure narratives.  Dreamers might recognize CE-5 as very similar to dream incubation or shamanic dreaming. D-SETI hosts a monthly online dream group to share dreams related to our CE-5 practice.
+
+# New Moon CE-5 and DSETI Incubation
+The idea is simple: include an invitation for contact in dreams in whatever monthly CE-5 practice you might do, then share and work with the dreams.  Many people choose New Moons for CE-5 because the night is darker, so we  

@@ -232,3 +232,6 @@ At the end of the draft for this essay, I reflected on the fact that I did not m
 Mike, aka Psionic Asset, Battista on The Good Trouble Show: https://www.youtube.com/watch?v=hb8GecZUKzQ&t=3776s
 Semivan on Engaging the Phenomenon: https://www.youtube.com/watch?v=KxtL-sBhe30
 Karla Turner's lecture: https://www.youtube.com/watch?v=4IxYPQedUSU&t=764s&pp=ygUTa2FybGEgdHVybmVyIHNlY3JldA%3D%3D
+# Note
+
+On 7/11/26, I posted this essay online.  As I was posting to X and Reddit, my wife called me up to hear her dream.  She is on a beach, a woman comes and gives her a sigil involving a star, written in the notes section of her book.  Then a tall thin man comes, who is creepy.  She needs to go into the bathroom, so she goes inside, but the man follows her.  He doesn't allow her to close the door, but she needs to go, so she looks at him or something like that.  At some point, he goes away, then there is a little boy who he seemed to inhabit or embody.

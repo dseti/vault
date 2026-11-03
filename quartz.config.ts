@@ -18,7 +18,7 @@ const config: QuartzConfig = {
       tagId: "G-0STV2RH15F",
     },
     locale: "en-US",
-    baseUrl: "dseti.org",
+    baseUrl: "research.dseti.org",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     outputDir: "public",
